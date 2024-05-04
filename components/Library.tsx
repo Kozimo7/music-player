@@ -2,8 +2,10 @@
 
 import { AiOutlinePlus } from "react-icons/ai";
 import { TbPlaylist } from "react-icons/tb";
+import useAuthModal from "@/hooks/useAuthModal";
 
 const Library = () => {
+    const authModal = useAuthModal();
     const onClick = () => {
         // Handle upload later
     };
