@@ -1,5 +1,7 @@
 "use client"
 
+import Image from "next/image";
+
 import useLoadImage from "@/hooks/useLoadImage";
 import { Song } from "@/types";
 
@@ -8,26 +10,66 @@ interface MediaItemProps {
     onClick?: (id: string) => void;
 }
 
-const MediaItem: React.FC<MediaItemProps>= ({
+const MediaItem: React.FC<MediaItemProps> = ({
     data,
     onClick
 }) => {
     const imageUrl = useLoadImage(data);
 
     const handleClick = () => {
-        if(onClick) {
+        if (onClick) {
             return onClick(data.id);
         }
         // TODO: default turn on player
-        // 3:23:00
+        // 3:23:35
     }
 
     return (
-        <div>
-            Media Item
+        <div
+            onClick={handleClick}
+            className="
+                flex 
+                items-center 
+                gap-x-4 
+                cursor-pointer
+                hover:bg-neutral-800/50
+                w-full
+                p-2
+                rounded-md
+            "
+        >
+            <div
+                className="
+                    relative
+                    rounded-md
+                    min-w-[48px]
+                    min-h-[48px]
+                    overflow-hidden
+                "
+            >
+                <Image
+                    fill
+                    src={imageUrl || '/images/liked.png'}
+                    alt="Media item"
+                    className="object-cover max-w-48px max-h-48px"
+                />
+            </div>
+            <div
+                className="
+                        flex
+                        flex-col
+                        gap-y-1
+                        overflow-hidden
+                ">
+                <p className="text-white truncate">
+                    {data.title}
+                </p>
+                <p className="text-neutral-400 text-sm truncate">
+                    {data.author}
+                </p>
+            </div>
         </div>
     );
 }
-
 
 export default MediaItem;
