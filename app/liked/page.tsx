@@ -66,6 +66,9 @@ const Liked = async () => {
                             >
                                 Liked Songs
                             </h1>
+                            <p className="text-neutral-400">
+                                {songs.length} songs
+                            </p>
                         </div>
                     </div>
                 </div>

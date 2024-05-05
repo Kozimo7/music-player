@@ -137,15 +137,15 @@ const PlayerContent: React.FC<PlayerContentProps> = ({
             <div>
                 <div
                     className="
-                    hidden 
-                    h-full 
-                    md:flex 
-                    justify-center 
-                    items-center
-                    w-full
-                    max-w-[722px]
-                    gap-x-6
-                "
+                        hidden 
+                        h-full 
+                        md:flex 
+                        justify-center 
+                        items-center
+                        w-full
+                        max-w-[960px]
+                        gap-x-6
+                    "
                 >
                     <AiFillStepBackward
                         onClick={onPlayPrevious}
@@ -154,16 +154,16 @@ const PlayerContent: React.FC<PlayerContentProps> = ({
                     <div
                         onClick={handlePlay}
                         className="
-                    flex
-                    items-center
-                    justify-center
-                    w-10
-                    h-10
-                    rounded-full
-                    bg-white
-                    p-1
-                    cursor-pointer
-                "
+                            flex
+                            items-center
+                            justify-center
+                            w-10
+                            h-10
+                            rounded-full
+                            bg-white
+                            p-1
+                            cursor-pointer
+                        "
                     >
                         <Icon size={30} className="text-black hover:scale-125" />
                     </div>
@@ -171,22 +171,23 @@ const PlayerContent: React.FC<PlayerContentProps> = ({
                         onClick={onPlayNext}
                         size={30}
                         className="text-neutral-400 cursor-pointer hover:text-white transition" />
-                <div className="flex w-full justify-center md:hidden">
-                    <div className="flex items-center gap-x-2 w-[120px]">
-                        <VolumeIcon
-                            onClick={toggleMute}
-                            className="cursor-pointer"
-                            size={34} />
-                        <Slider
-                            value={volume}
-                            onChange={(value) => setVolume(value)} />
+                        
+                    <div className="flex w-full justify-center md:hidden">
+                        <div className="flex items-center gap-x-2 w-[120px]">
+                            <VolumeIcon
+                                onClick={toggleMute}
+                                className="cursor-pointer"
+                                size={34} />
+                            <Slider
+                                value={volume}
+                                onChange={(value) => setVolume(value)} />
+                        </div>
                     </div>
-                </div>
                 </div>
             </div>
            
             <div className="hidden md:flex w-full justify-end pr-2">
-                <div className="flex items-center gap-x-2 w-[120px]">
+                <div className="flex items-center gap-x-2 w-[180px]">
                     <VolumeIcon 
                         onClick={toggleMute}
                         className="cursor-pointer"
