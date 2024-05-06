@@ -100,27 +100,31 @@ const Header: React.FC<HeaderProps> = ({
                     items-center
                     gap-x-2
                 ">
-                    <button className="
-                        rounded-full
-                        p-2
-                        bg-white
-                        flex
-                        items-center
-                        justify-center
-                        hover:opacity-75
-                        transition
+                    <button
+                        onClick={() => router.push('/')} 
+                        className="
+                            rounded-full
+                            p-2
+                            bg-white
+                            flex
+                            items-center
+                            justify-center
+                            hover:opacity-75
+                            transition
                         ">
                         <HiHome className="text-black size={20}" />
                     </button>
-                    <button className="
-                        rounded-full
-                        p-2
-                        bg-white
-                        flex
-                        items-center
-                        justify-center
-                        hover:opacity-75
-                        transition
+                    <button
+                        onClick={() => router.push('/search')} 
+                        className="
+                            rounded-full
+                            p-2
+                            bg-white
+                            flex
+                            items-center
+                            justify-center
+                            hover:opacity-75
+                            transition
                         ">
                         <BiSearch className="text-black size={20}" />
                     </button>
@@ -148,7 +152,7 @@ const Header: React.FC<HeaderProps> = ({
                             Logout
                         </Button>
                         <Button
-                            onClick={() => router.push('/account')}
+                            onClick={() => router.push('/')}
                             className="bg-white"
                         >
                             <FaUserAlt />

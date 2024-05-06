@@ -1,6 +1,6 @@
 "use client";
 
-import qs from 'query-string';   
+import qs from 'query-string';
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
@@ -27,7 +27,7 @@ const SearchInput = () => {
     }, [debouncedValue, router]);
 
     return (
-        <Input 
+        <Input
             placeholder="Search for something you want to listen to"
             value={value}
             onChange={(e) => setValue(e.target.value)}

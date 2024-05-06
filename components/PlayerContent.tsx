@@ -115,23 +115,35 @@ const PlayerContent: React.FC<PlayerContentProps> = ({
                     justify-end
                     items-center
                 "
-            >
+            >   
+
+                <AiFillStepBackward
+                    onClick={onPlayPrevious}
+                    size={30}
+                    className="text-neutral-400 cursor-pointer hover:text-white transition" />
+
                 <div
-                    onCanPlay={handlePlay}
+                    onClick={handlePlay}
                     className="
-                        h-10
-                        w-10
-                        flex
-                        items-center
-                        justify-center
-                        rounded-full
-                        bg-white
-                        p-1
-                        cursor-pointer
-                    "
+                            flex
+                            items-center
+                            justify-center
+                            w-10
+                            h-10
+                            rounded-full
+                            bg-white
+                            p-1
+                            cursor-pointer
+                        "
                 >
-                    <Icon size={30} className="text-black"/>
+                    <Icon size={30} className="text-black" />
                 </div>
+
+                <AiFillStepForward
+                        onClick={onPlayNext}
+                        size={30}
+                        className="text-neutral-400 cursor-pointer hover:text-white transition" />
+
             </div>
 
             <div>

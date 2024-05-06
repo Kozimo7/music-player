@@ -56,19 +56,19 @@ const ListItem: React.FC<ListItemProps> = ({
         </p>
         <div
             className="
-            absolute
-            transfiton
-            opacity-0
-            rounded-full
-            flex
-            item-center
-            justify-center
-            bg-green-500
-            p-4
-            drop-shadow-md
-            right-5
-            group-hover:opacity-100
-            hover:-scale-110
+                transition
+                opacity-0
+                rounded-full
+                flex
+                bg-green-500
+                p-4
+                drop-shadow-md
+                right-50
+                translate
+                translate-y-1/4
+                group-hover:opacity-100
+                group-hover:translate-y-0
+                hover:scale-110
             "
         >
             <FaPlay className="text-black" />
