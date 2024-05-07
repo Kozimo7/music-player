@@ -25,7 +25,6 @@ const ListItem: React.FC<ListItemProps> = ({
     const { user } = useUser();
 
     const onClick = () => {
-        toast.success("You clicked on the item");
         // add auth check here
         if (!user) {
             return authModal.onOpen();

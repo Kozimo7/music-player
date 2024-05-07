@@ -32,7 +32,15 @@ const Header: React.FC<HeaderProps> = ({
     const { user } = useUser();
 
     const uploadModal = useUploadModal();
-    const onClick = () => {
+
+    const onClickSearch = () => {
+        if(!user) {
+            return authModal.onOpen();
+        }
+        router.push('/search');
+    }
+
+    const onClickUpload = () => {
         if (!user) {
             return authModal.onOpen();
         }
@@ -43,7 +51,6 @@ const Header: React.FC<HeaderProps> = ({
     const handleLogout = async () => {
         const { error } = await supabaseClient.auth.signOut();
 
-        //! TODO: reset playing songs
         router.refresh();
 
         if(error) {
@@ -126,7 +133,7 @@ const Header: React.FC<HeaderProps> = ({
                         <HiHome className="text-black size={20}" />
                     </button>
                     <button
-                        onClick={() => router.push('/search')} 
+                        onClick={onClickSearch} 
                         className="
                             rounded-full
                             p-2
@@ -141,7 +148,7 @@ const Header: React.FC<HeaderProps> = ({
                     </button>
 
                     <button
-                        onClick={onClick}
+                        onClick={onClickUpload}
                         className="
                             rounded-full
                             p-2
